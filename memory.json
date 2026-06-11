@@ -1,0 +1,35 @@
+{
+  "bilgi_bankasi": {},
+  "kutuphaneler": {
+    "numpy": {
+      "tanim": "Sayısal hesaplama ve N-Boyutlu dizi (ndarray) motoru.",
+      "mantik": "Vektörizasyon (Döngü kullanmadan dizi işlemleri yapmak).",
+      "anahtar_kodlar": "import numpy as np; np.array(); np.dot();",
+      "matematik": "Lineer cebir işlemlerini CPU düzeyinde optimize eder."
+    },
+    "pandas": {
+      "tanim": "Tablosal veri analizi ve DataFrame yönetim kütüphanesi.",
+      "mantik": "Seriler ve DataFrame yapısı üzerinden veri manipülasyonu.",
+      "anahtar_kodlar": "import pandas as pd; pd.read_csv(); df.groupby();",
+      "matematik": "İstatistiksel özetler ve veri yapılandırma."
+    },
+    "sentinel": {
+      "tanim": "Sistem ve Mimar izleme güvenlik protokolü.",
+      "mantik": "Anomali tespiti ve sistem süreçlerinin Mimar ile senkronize edilmesi.",
+      "anahtar_kodlar": "import os; import psutil; psutil.net_connections();",
+      "matematik": "Davranışsal analiz ve eşik değer optimizasyonu."
+    },
+    "matplotlib": {
+      "tanim": "Veri görselleştirme ve grafik çizim kütüphanesi.",
+      "mantik": "Verileri çizgi, sütun veya pasta grafiğine dönüştürme.",
+      "anahtar_kodlar": "import matplotlib.pyplot as plt; plt.show();",
+      "matematik": "Geometrik projeksiyon ve koordinat sistemi yönetimi."
+    },
+    "psutil": {
+      "tanim": "Sistem kaynakları ve süreç yönetimi kütüphanesi.",
+      "mantik": "İşlemci, bellek ve disk kullanımını anlık izleme.",
+      "anahtar_kodlar": "import psutil; psutil.cpu_percent(); psutil.virtual_memory();",
+      "matematik": "Kaynak kullanım istatistikleri ve zaman serisi analizi."
+    }
+  }
+}

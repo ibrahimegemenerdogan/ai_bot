@@ -1,0 +1,42 @@
+İşte APRA v23.0'ın şu anki Komut İstihbaratı ve ona ne dersen ne yapacağının listesi:
+
+🧠 1. Kademe: Ana Menü (APRA.js)
+node apra.js yazdığında karşına çıkan ilk seçenekler:
+
+u (Upload): APRA'ya yeni bir bilgi öğretirsin. (Örn: "Şu şifreleme yöntemini unutma").
+
+lib (Library): Zihnine yeni bir teknik kütüphane entegre edersin.
+
+q (Query): Asıl operasyonel gücün başladığı "Sorgu" katmanıdır.
+
+🔫 2. Kademe: Operasyonel Komutlar (q Modu İçindeyken)
+q moduna girdikten sonra APRA şu anahtar kelimelere göre apra_core.py dosyasını baştan aşağı değiştirir:
+
+A) "Sentinel Dashboard" (Sistem İzleme)
+Komutlar: monitor, live, dashboard, status, izle.
+
+Ne Yapar: apra_core.py'ı canlı bir izleme paneline dönüştürür. CPU, RAM ve sistem sağlığını anlık grafiklerle (terminalde) gösterir.
+
+B) "Network Intel" (İstihbarat & Tarama)
+Komutlar: test, port, track, location, trace, konum.
+
+Ne Yapar: Bilgisayarındaki açık kapıları (portları) tarar, dış dünyaya sızan bir bağlantı var mı bakar ve hırsızın IP/Konum bilgilerini sorgular.
+
+C) "Phantom Combat" (Savaş & Adli Tıp)
+Komutlar: war, combat, forensic, phantom, savaş, vaka, destroy, hunt, camera.
+
+Ne Yapar: En güçlü moddur. * Sistemi sessizce dinler.
+
+Saldırganı bulduğunda renkli boks maçı (Yeşil/Sarı/Kırmızı) başlar.
+
+Otomatik olarak Ekran Görüntüsü ve Kamera Fotoğrafı alır.
+
+Hırsızı Mirage (İllüzyon) moduna hapseder.
+
+Tüm kanıtları POLICE_READY_EVIDENCE.zip olarak paketler.
+
+🛠️ 3. Kademe: İnfaz (Python Tarafı)
+APRA.js üzerinden komutu verip apra_core.py dosyasını oluşturduktan sonra, operasyonu başlatmak için her zaman şu komutu kullanmalısın:
+
+Bash
+python apra_core.py
